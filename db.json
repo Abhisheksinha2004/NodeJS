@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Netflix subscription",
+    "amount": 499
+  },
+  {
+    "name": "Prime subscription",
+    "amount": 399
+  },
+  {
+    "name": "GYM subscription",
+    "amount": 4999
+  }
+]
